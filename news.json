@@ -1,7 +1,97 @@
 {
-  "updated": "2026-11-27T19:42:47.718341Z",
-  "count": 38,
+  "updated": "2026-11-30T23:46:30.697555Z",
+  "count": 39,
   "items": [
+    {
+      "title": "\u2018Congress and the Pentagon must rebuild trust. Our common defense depends on it.\u2019",
+      "link": "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/",
+      "pubDate": "2026-11-30T22:00:00Z",
+      "snippet": "For U.S. national security, crucial is the partnership required between Congress and the Defense Department, Kathleen H. Hicks and William \u201cMac\u201d Thornberry argue.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "US blows up Iranian drone in struggle against magnetic mines",
+      "link": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+      "pubDate": "2026-11-30T21:45:42Z",
+      "snippet": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping route of magnetic sea mines. &#1...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Poland picks Palantir\u2019s Maven to power military decision-making with AI",
+      "link": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
+      "pubDate": "2026-11-30T17:46:34Z",
+      "snippet": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
+      "link": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/",
+      "pubDate": "2026-11-30T16:53:51Z",
+      "snippet": "Ukraine\u2019s Defense Ministry confirmed to Defense News that it has hit several Russian Iskander and S-400 systems in recent months.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
+      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+      "pubDate": "2026-11-30T14:00:00Z",
+      "snippet": "The Spanish company&#8217;s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while th...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "This bullet-stopping metal foam could make cars dramatically safer",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+      "pubDate": "2026-11-30T12:45:40Z",
+      "snippet": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energ...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
+    {
+      "title": "Army misused emergency contracts for billions in purchases, IG finds",
+      "link": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
+      "pubDate": "2026-11-30T12:00:00Z",
+      "snippet": "A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used the special provision for billions of dolla...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+      "pubDate": "2026-11-29T13:07:19Z",
+      "snippet": "Microscopic vibrations hidden beneath airplane wings could hold the key to dramatically reducing aircraft fuel consumption. Researchers have achieved two major breakthroughs that allow specially engin...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
+    {
+      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+      "pubDate": "2026-11-29T11:26:47Z",
+      "snippet": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engin...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
+    {
+      "title": "Scientists create stunning, non-fading paint without a single pigment",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+      "pubDate": "2026-11-28T13:34:17Z",
+      "snippet": "Researchers have developed a pigment-free coating that delivers the rich, glossy appearance of automotive paint without the problem of fading. Inspired by nature, the technology uses microscopic silic...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
     {
       "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
       "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
@@ -30,15 +120,6 @@
       "color": "#8b1a1a"
     },
     {
-      "title": "France kicks off defense-industry pact to build up counter-drone efforts",
-      "link": "https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/",
-      "pubDate": "2026-11-27T11:12:42Z",
-      "snippet": "The wars in Ukraine and the Middle East have been a \u201cquite brutal reality check,\u201d and French forces have an urgent need for counter-drone capabilities, said Alice Rufo, France\u2019s junior minister for th...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
       "title": "Harvard\u2019s tiny UV light chip could help shrink quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
       "pubDate": "2026-11-27T03:22:20Z",
@@ -55,33 +136,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "US Air Force buys final KC-46 lot under Boeing\u2019s original tanker deal",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
-      "pubDate": "2026-11-25T14:58:13Z",
-      "snippet": "The Pentagon announced a $2.82 billion Boeing contract for 15 more KC-46A Pegasus tankers, the final production lot under the program's original 2011 contract.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Japan to use Indian ranges for long-range missile training under new pact",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact/",
-      "pubDate": "2026-11-25T14:54:29Z",
-      "snippet": "Japanese officials visited India in October to assess whether its missile ranges could accommodate training with anti-ship missiles and smaller attack drones.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Buried in Italy\u2019s budget, officials see Rome meeting NATO spending target",
-      "link": "https://www.defensenews.com/global/europe/2026/11/25/buried-in-italys-budget-officials-see-rome-meeting-nato-spending-target/",
-      "pubDate": "2026-11-25T10:22:51Z",
-      "snippet": "The numbers cannot be found in this year\u2019s Italian defense budget, but the country has achieved a promised spending total on defense and domestic security equal to 2.8% of GDP in 2026, officials have ...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
@@ -228,15 +282,6 @@
       "color": "#2a9d8f"
     },
     {
-      "title": "Commercial Space Federation Welcomes CesiumAstro as a New Associate Member",
-      "link": "https://spacenews.com/commercial-space-federation-welcomes-cesiumastro-as-a-new-associate-member/",
-      "pubDate": "2026-11-13T18:00:00Z",
-      "snippet": "November 13, 2026\u2014 Washington, D.C.\u2014The Commercial Space Federation (CSF) is pleased to welcome CesiumAstro as its newest Associate Member. A global leader in advanced connectivity solutions for the s...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
       "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
       "link": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
       "pubDate": "2026-11-13T05:26:41Z",
@@ -304,42 +349,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/10/261030002935.htm",
       "pubDate": "2026-10-31T02:09:38Z",
       "snippet": "Scientists have recreated a primordial state of matter from the dawn of the universe by colliding oxygen nuclei at nearly the speed of light. The surprising results show that this exotic substance can...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "A tiny laser beam could make computer memory 1,000 times faster",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261025073046.htm",
-      "pubDate": "2026-10-27T09:22:06Z",
-      "snippet": "Scientists at UC San Diego have developed a surprising new way to store digital information using light instead of magnets, potentially paving the way for smaller, faster, and more energy-efficient me...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "Scientists discover a hidden flaw that challenges 40 years of superconductor science",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261023023731.htm",
-      "pubDate": "2026-10-25T02:19:07Z",
-      "snippet": "A superconducting material studied for 40 years has turned out to be far more complex than scientists believed. Advanced 3D imaging revealed a hidden patchwork of crystal structures, with unusually wi...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "A tiny defect in a crystal reveals a big quantum surprise",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261022081302.htm",
-      "pubDate": "2026-10-23T10:22:55Z",
-      "snippet": "Researchers have solved a long-standing challenge in understanding how tiny defects in materials like diamond and silicon carbide behave when exposed to light. Their new computational method revealed ...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "A revolutionary new microscope could reveal the hidden machinery of life",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261021231230.htm",
-      "pubDate": "2026-10-22T11:30:49Z",
-      "snippet": "Researchers have developed a revolutionary microscope that uses an incredibly powerful laser to make previously invisible cellular structures easier to see. The technology dramatically improves image ...",
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
