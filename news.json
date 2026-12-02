@@ -1,42 +1,114 @@
 {
-  "updated": "2026-11-30T23:46:30.697555Z",
-  "count": 39,
+  "updated": "2026-12-02T08:19:19.741051Z",
+  "count": 41,
   "items": [
     {
-      "title": "\u2018Congress and the Pentagon must rebuild trust. Our common defense depends on it.\u2019",
-      "link": "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/",
-      "pubDate": "2026-11-30T22:00:00Z",
-      "snippet": "For U.S. national security, crucial is the partnership required between Congress and the Defense Department, Kathleen H. Hicks and William \u201cMac\u201d Thornberry argue.",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "pubDate": "2026-12-02T04:08:48Z",
+      "snippet": "TURIN, Italy \u2014 Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellit...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
+      "link": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+      "pubDate": "2026-12-01T22:02:13Z",
+      "snippet": "A new NATO force designed to move quickly from Sweden to defend Finland along its long border with Russia moved out recently for drills in Lapland to test cooperative abilities.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
     },
     {
-      "title": "US blows up Iranian drone in struggle against magnetic mines",
-      "link": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
-      "pubDate": "2026-11-30T21:45:42Z",
-      "snippet": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping route of magnetic sea mines. &#1...",
+      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+      "link": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "pubDate": "2026-12-01T20:10:07Z",
+      "snippet": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
     },
     {
-      "title": "Poland picks Palantir\u2019s Maven to power military decision-making with AI",
-      "link": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
-      "pubDate": "2026-11-30T17:46:34Z",
-      "snippet": "Poland has signed a contract with American technology company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
+      "title": "YFQ-42A Vengeance becomes first CCA to fire air-to-air munition from internal weapons bay",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/",
+      "pubDate": "2026-12-01T17:53:37Z",
+      "snippet": "From its internal weapons bay, the YFQ-42 Vengeance CCA fired an AIM-120 at a digital target in secluded airspace over the Mojave Desert.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
     },
     {
-      "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
-      "link": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/",
-      "pubDate": "2026-11-30T16:53:51Z",
-      "snippet": "Ukraine\u2019s Defense Ministry confirmed to Defense News that it has hit several Russian Iskander and S-400 systems in recent months.",
+      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
+      "link": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
+      "pubDate": "2026-12-01T17:45:06Z",
+      "snippet": "Boeing\u2019s MQ-28 Ghost Bat drone dropped a bomb at a ground target for the first time, less than a year after the aircraft fired its first air-to-air missile. The company announced Tuesday that the MQ-2...",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
+    },
+    {
+      "title": "Production delays snag the US Army\u2019s new 120mm tank shell",
+      "link": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+      "pubDate": "2026-12-01T17:26:57Z",
+      "snippet": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "NATO\u2019s new Arctic force drills with Finnish troops for first time",
+      "link": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/",
+      "pubDate": "2026-12-01T16:20:48Z",
+      "snippet": "A new NATO force designed to move quickly from Sweden to defend Finland is training with Finnish troops in Arctic Lapland for the first time, testing how the alliance would reinforce its longest borde...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Vengeance becomes first CCA to fire munitions from internal weapons bay",
+      "link": "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/",
+      "pubDate": "2026-12-01T15:47:13Z",
+      "snippet": "The Air Force released footage this week of General Atomics Aeronautical Systems\u2019 YFQ-42A launching an AMRAAM from its internal weapons bay.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+      "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+      "pubDate": "2026-12-01T15:45:53Z",
+      "snippet": "A buyer may spot a supplier&#8217;s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer [&#8230;]\nThe post What...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "Boeing\u2019s Ghost Bat combat drone executes its first air-to-ground strike",
+      "link": "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/",
+      "pubDate": "2026-12-01T15:34:25Z",
+      "snippet": "Boeing announced that its new autonomous collaborative combat aircraft, the MQ-28, successfully launched a small diameter bomb for the first time at a testing range in California.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "pubDate": "2026-12-01T12:42:15Z",
+      "snippet": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scien...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
+    {
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "pubDate": "2026-12-01T11:00:00Z",
+      "snippet": "LOS ANGELES, Tuesday, Dec 1st, 2026 &#8211; Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft enginee...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
     },
     {
       "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
@@ -55,15 +127,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "Army misused emergency contracts for billions in purchases, IG finds",
-      "link": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
-      "pubDate": "2026-11-30T12:00:00Z",
-      "snippet": "A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used the special provision for billions of dolla...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
@@ -100,24 +163,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "Hackers breach US Air Force flagship Cloud One computing platform",
-      "link": "https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-      "pubDate": "2026-11-27T14:23:36Z",
-      "snippet": "Hackers have reportedly breached the service's flagship cloud computing platform, in a development that could jeopardize a vast swathe of tactical, personnel and logistics data.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "A race for lifesaving battlefield drones | Defense News Weekly Full Episode 11.24.26",
-      "link": "https://www.defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26/",
-      "pubDate": "2026-11-27T14:00:00Z",
-      "snippet": "While Ukrainian innovators pioneer frontline aerial drone evacuation, DARPA develops AI-assisted robots to find and assess injured troops and civilians. The race to save lives is on.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Harvard\u2019s tiny UV light chip could help shrink quantum computers",
@@ -219,15 +264,6 @@
       "color": "#1a6da8"
     },
     {
-      "title": "Cosmo Bee to flight-test Honeybee Hall thruster with D-Orbit in 2027",
-      "link": "https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/",
-      "pubDate": "2026-11-17T08:00:00Z",
-      "snippet": "Daejeon, Republic of Korea &#8211; October 14, 2026: South Korean space electric propulsion startup Cosmo Bee plans to conduct an in-orbit flight test of its 10 mN-class Honeybee Hall thruster [&#8230...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
       "title": "A material just one atom thick reveals a strange quantum secret",
       "link": "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
       "pubDate": "2026-11-17T01:25:39Z",
@@ -235,15 +271,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "SpaceNukes Opens Los Alamos Manufacture and Materials Facility to Build Its Next-Generation Space Reactor",
-      "link": "https://spacenews.com/spacenukes-opens-los-alamos-manufacture-and-materials-facility-to-build-its-next-generation-space-reactor/",
-      "pubDate": "2026-11-16T20:00:00Z",
-      "snippet": "LOS ALAMOS, N.M., Nov. 16, 2026 \u2014 Space Nuclear Power Corp. (SpaceNukes) opened its Manufacture and Materials Development Facility at 150 Central Park Square in Los Alamos on Nov. 13. [&#8230;]\nThe po...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
     },
     {
       "title": "The secret to building Moon bases may be hiding in emergency blankets",
@@ -340,15 +367,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/10/261031221211.htm",
       "pubDate": "2026-11-03T02:39:04Z",
       "snippet": "Scientists at CERN's Large Hadron Collider have uncovered compelling new evidence that even relatively small atomic collisions can recreate the extraordinary state of matter that filled the universe m...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "Scientists smash oxygen nuclei to recreate matter from the Big Bang",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261030002935.htm",
-      "pubDate": "2026-10-31T02:09:38Z",
-      "snippet": "Scientists have recreated a primordial state of matter from the dawn of the universe by colliding oxygen nuclei at nearly the speed of light. The surprising results show that this exotic substance can...",
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
