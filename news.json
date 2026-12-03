@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-02T08:19:19.741051Z",
-  "count": 41,
+  "updated": "2026-12-03T12:58:09.347136Z",
+  "count": 39,
   "items": [
+    {
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
+      "pubDate": "2026-12-03T02:00:00Z",
+      "snippet": "IRVINE, Calif. \u2014 Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Or...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "US Army to test robots for hauling supplies in the Arctic",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
+      "pubDate": "2026-12-03T00:07:45Z",
+      "snippet": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Basalt Space: Why we\u2019re here.",
+      "link": "https://spacenews.com/basalt-space-why-were-here/",
+      "pubDate": "2026-12-02T14:00:00Z",
+      "snippet": "Bringing scalable space to market. It\u2019s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as [&#8230;]\nThe post...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "How drones and hypersonic missiles are shaping naval radar design",
+      "link": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
+      "pubDate": "2026-12-02T11:10:14Z",
+      "snippet": "\u201cWe can\u2019t afford to lose track of the target for more than five seconds, because after five seconds, even a single second, we don\u2019t know if we\u2019ll be able to find it again,\u201d Marceau said.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
       "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
@@ -39,42 +75,6 @@
       "color": "#8b1a1a"
     },
     {
-      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
-      "link": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
-      "pubDate": "2026-12-01T17:45:06Z",
-      "snippet": "Boeing\u2019s MQ-28 Ghost Bat drone dropped a bomb at a ground target for the first time, less than a year after the aircraft fired its first air-to-air missile. The company announced Tuesday that the MQ-2...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Production delays snag the US Army\u2019s new 120mm tank shell",
-      "link": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
-      "pubDate": "2026-12-01T17:26:57Z",
-      "snippet": "The contractor has delivered only 1.5% of rounds that it was scheduled to send to the government between 2021 and 2026, a federal watchdog found.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "NATO\u2019s new Arctic force drills with Finnish troops for first time",
-      "link": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/",
-      "pubDate": "2026-12-01T16:20:48Z",
-      "snippet": "A new NATO force designed to move quickly from Sweden to defend Finland is training with Finnish troops in Arctic Lapland for the first time, testing how the alliance would reinforce its longest borde...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Vengeance becomes first CCA to fire munitions from internal weapons bay",
-      "link": "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/",
-      "pubDate": "2026-12-01T15:47:13Z",
-      "snippet": "The Air Force released footage this week of General Atomics Aeronautical Systems\u2019 YFQ-42A launching an AMRAAM from its internal weapons bay.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
       "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
       "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
       "pubDate": "2026-12-01T15:45:53Z",
@@ -82,15 +82,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "Boeing\u2019s Ghost Bat combat drone executes its first air-to-ground strike",
-      "link": "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/",
-      "pubDate": "2026-12-01T15:34:25Z",
-      "snippet": "Boeing announced that its new autonomous collaborative combat aircraft, the MQ-28, successfully launched a small diameter bomb for the first time at a testing range in California.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
@@ -250,15 +241,6 @@
       "link": "https://spacenews.com/origami-and-solar-arrays/",
       "pubDate": "2026-11-18T16:56:05Z",
       "snippet": "In this episode of SpaceMinds, SpaceNews\u2019 Mike Gruss talks with Thomas Sinn, the CEO of Dcubed, at Space Tech Expo Europe. They discuss the company&#8217;s new $30 million funding round, [&#8230;]\nThe...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "How AI is pushing satellites to evolve",
-      "link": "https://spacenews.com/how-ai-is-pushing-satellites-to-evolve/",
-      "pubDate": "2026-11-17T17:02:33Z",
-      "snippet": "During the first day of Space Tech Expo Europe, SpaceNews\u2019 Mike Gruss sits down with Pieter van Duijn, the chief technology officer of Loft Orbital. They discuss the growing level [&#8230;]\nThe post H...",
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
