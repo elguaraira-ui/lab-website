@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-03T12:58:09.347136Z",
+  "updated": "2026-12-04T19:29:33.359060Z",
   "count": 39,
   "items": [
+    {
+      "title": "US Army to prioritize plug-and-play features in spending on new weapons",
+      "link": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+      "pubDate": "2026-12-04T19:10:10Z",
+      "snippet": "The U.S. Army acquisition trend follows lessons from the war in Ukraine, where sensors, electronic warfare, precision fires and low-cost drones are putting all forces at risk all the time.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "China to display wide array of weapons at air show",
+      "link": "https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/",
+      "pubDate": "2026-12-04T14:27:15Z",
+      "snippet": "The Chinese military will debut new systems at its biennial exhibition, from tanks to drones and helicopters.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin\u2019s first batch",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+      "pubDate": "2026-12-04T12:42:58Z",
+      "snippet": "Germany has received its fifth Boeing P-8A Poseidon submarine-hunter aircraft, completing the first batch out of a total of eight aircraft bought in two orders.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "The PLA super-sizes its weapons displays it at China\u2019s biennial air show",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+      "pubDate": "2026-12-04T11:34:32Z",
+      "snippet": "China\u2019s armed forces will display an unusually large, advanced arsenal at an international air show next week in an effort to show strength before a domestic audience and foreign governments, and with...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+      "link": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+      "pubDate": "2026-12-04T10:34:46Z",
+      "snippet": "The alliance\u2019s Eastern Flank Deterrence Initiative is moving toward an initial operational capability for counter-drone operations in 2027.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "US Army looks to transform commercial bulldozers for combat",
+      "link": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
+      "pubDate": "2026-12-03T20:40:48Z",
+      "snippet": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Cimarron Selects AdaCore\u2019s SPARK Pro for AURORA Resilient Space Middleware",
+      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
+      "pubDate": "2026-12-03T18:19:00Z",
+      "snippet": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AUROR...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "The threats to space and the space industry in 2027",
+      "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
+      "pubDate": "2026-12-03T16:44:38Z",
+      "snippet": "In this episode, SpaceNews\u2019 Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews\u2019 annual Icon awards. The two [&#8230;]\nThe post The thr...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
     {
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
       "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
@@ -10,15 +82,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "US Army to test robots for hauling supplies in the Arctic",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-      "pubDate": "2026-12-03T00:07:45Z",
-      "snippet": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Basalt Space: Why we\u2019re here.",
@@ -30,15 +93,6 @@
       "color": "#1a6da8"
     },
     {
-      "title": "How drones and hypersonic missiles are shaping naval radar design",
-      "link": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
-      "pubDate": "2026-12-02T11:10:14Z",
-      "snippet": "\u201cWe can\u2019t afford to lose track of the target for more than five seconds, because after five seconds, even a single second, we don\u2019t know if we\u2019ll be able to find it again,\u201d Marceau said.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
       "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
       "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
       "pubDate": "2026-12-02T04:08:48Z",
@@ -46,33 +100,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
-      "link": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
-      "pubDate": "2026-12-01T22:02:13Z",
-      "snippet": "A new NATO force designed to move quickly from Sweden to defend Finland along its long border with Russia moved out recently for drills in Lapland to test cooperative abilities.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
-      "link": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
-      "pubDate": "2026-12-01T20:10:07Z",
-      "snippet": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "YFQ-42A Vengeance becomes first CCA to fire air-to-air munition from internal weapons bay",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/",
-      "pubDate": "2026-12-01T17:53:37Z",
-      "snippet": "From its internal weapons bay, the YFQ-42 Vengeance CCA fired an AIM-120 at a digital target in secluded airspace over the Mojave Desert.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
@@ -214,33 +241,6 @@
       "link": "https://spacenews.com/making-the-case-for-optical/",
       "pubDate": "2026-11-19T15:38:18Z",
       "snippet": "In this episode of Space Minds, SpaceNews\u2019 Mike Gruss speaks with Jean-Fran\u00e7ois Morizur, the co-founder and CEO of Cailabs, at Space Tech Expo Europe. Morizur discusses the misconceptions with laser [...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers",
-      "link": "https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-data-centers/",
-      "pubDate": "2026-11-18T22:02:00Z",
-      "snippet": "\u2013 Collaboration to assess next-generation ultralight solar cells for space-based computing infrastructure \u2013 Partnership brings together Korean space energy technology and French orbital infrastructure...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Space Center",
-      "link": "https://spacenews.com/all-points-logistics-announces-partnership-with-expeditors-for-space-prep-logistics-center-at-kennedy-space-center/",
-      "pubDate": "2026-11-18T20:31:51Z",
-      "snippet": "MERRITT ISLAND, FL, November 18, 2026 \u2014 All Points Logistics has announced a partnership with Expeditors International of Washington, Inc. (NYSE: EXPD) to serve as the exclusive logistics provider for...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "Origami and solar arrays",
-      "link": "https://spacenews.com/origami-and-solar-arrays/",
-      "pubDate": "2026-11-18T16:56:05Z",
-      "snippet": "In this episode of SpaceMinds, SpaceNews\u2019 Mike Gruss talks with Thomas Sinn, the CEO of Dcubed, at Space Tech Expo Europe. They discuss the company&#8217;s new $30 million funding round, [&#8230;]\nThe...",
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
