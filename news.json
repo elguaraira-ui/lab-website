@@ -1,21 +1,57 @@
 {
-  "updated": "2026-12-08T00:06:31.445667Z",
-  "count": 37,
+  "updated": "2026-12-08T22:07:19.897791Z",
+  "count": 39,
   "items": [
     {
-      "title": "British Navy to launch Northrop\u2019s \u2018Talon\u2019 combat drone from aircraft carrier",
-      "link": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
-      "pubDate": "2026-12-07T17:19:32Z",
-      "snippet": "The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it seeks jet-powered drones to fly alongside its F-35B fleet.",
+      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
+      "link": "https://www.defensenews.com/video/2026/12/08/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
+      "pubDate": "2026-12-08T21:50:00Z",
+      "snippet": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.\u2019s layered drone defense priorities.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
     },
     {
-      "title": "Advancing on all fronts: International weapons systems | Defense News Weekly Full Episode 12.8.26",
-      "link": "https://www.defensenews.com/video/2026/12/07/advancing-on-all-fronts-international-weapons-systems-defense-news-weekly-full-episode-12-8-26/",
-      "pubDate": "2026-12-07T15:50:23Z",
-      "snippet": "Along the Arctic borders, high-altitude flight paths, and the space domain, militaries around the globe are making advancements. Plus: Insight into the U.S.\u2019s layered drone defense priorities.",
+      "title": "Autonomous Black Hawk navigates, lands without assistance",
+      "link": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/",
+      "pubDate": "2026-12-08T21:28:35Z",
+      "snippet": "The recent demo was a \"significant step\" in the Army's effort to convert existing UH-60L Black Hawks into aircraft that can operate with or without pilots.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+      "pubDate": "2026-12-08T17:09:06Z",
+      "snippet": "China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from ...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "US Marine Corps seeks device to scan enemy vehicles for digital data",
+      "link": "https://www.defensenews.com/industry/2026/12/08/us-marine-corps-seeks-device-to-scan-enemy-vehicles-for-digital-data/",
+      "pubDate": "2026-12-08T16:39:43Z",
+      "snippet": "The Marine Corps is looking for a small device that can access vehicle information systems on \u201ca broad registry of modern commercial and civilian vehicles.\"",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "pubDate": "2026-12-08T16:09:19Z",
+      "snippet": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "British Navy to launch Northrop\u2019s \u2018Talon\u2019 combat drone from aircraft carrier",
+      "link": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+      "pubDate": "2026-12-07T17:19:32Z",
+      "snippet": "The British Royal Navy is to fly a Northrop Grumman Collaborative Combat Aircraft (CCA) from the deck of an aircraft carrier next year as it seeks jet-powered drones to fly alongside its F-35B fleet.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
@@ -34,24 +70,6 @@
       "link": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
       "pubDate": "2026-12-07T13:06:22Z",
       "snippet": "With NATO\u2019s Eastern Flank Deterrence Initiative targeting an initial counter-drone operational capability in 2027, U.S. Army commanders say its data backbone could allow allies to freely share data wh...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "The long reach of the US Army\u2019s Multi-Domain Task Forces, explained",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
-      "pubDate": "2026-12-07T12:35:52Z",
-      "snippet": "Their purpose is to be the eyes and ears on the ground in faraway places, training their long-range weaponry on locales that would become strategically important in the event of a conflict.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
-      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
-      "pubDate": "2026-12-04T23:58:22Z",
-      "snippet": "The aircraft was reportedly taking part in a mission near the contested waterway when it went down.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
