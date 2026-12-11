@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-10T01:09:33.830613Z",
-  "count": 40,
+  "updated": "2026-12-11T03:57:45.575974Z",
+  "count": 39,
   "items": [
+    {
+      "title": "BAE wins 10-year, \u00a33.85 billion contract to sustain UK\u2019s Typhoon fleet",
+      "link": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+      "pubDate": "2026-12-11T00:01:00Z",
+      "snippet": "BAE Systems won a ten-year contract to sustain the Royal Air Force\u2019s fleet of Eurofighter Typhoon jets, with the agreement valued at \u00a33.85 billion (US$5 billion).",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+      "pubDate": "2026-12-10T19:41:56Z",
+      "snippet": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of communication with the nuc...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+      "link": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "pubDate": "2026-12-10T18:24:15Z",
+      "snippet": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "pubDate": "2026-12-10T15:36:06Z",
+      "snippet": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress.\nThe post Space Force targets budget and procurement rules in next phase of reforms ...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "A new test for Space Force acquisition",
+      "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+      "pubDate": "2026-12-10T15:03:03Z",
+      "snippet": "In this episode, SpaceNews\u2019 Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be do...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
+      "link": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
+      "pubDate": "2026-12-10T12:27:33Z",
+      "snippet": "Owned by Elbit since 1995, the facility became a prominent target of demonstrations and vandalism by anti-Israel groups from across the United Kingdom.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "Pentagon adopts \u2018incorrect targeting,\u2019 retires \u2018friendly fire\u2019 after F-16 shot down",
       "link": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
@@ -30,42 +84,6 @@
       "color": "#1a6da8"
     },
     {
-      "title": "US Army \u2018absolutely failed\u2019 to learn Ukraine\u2019s counter-drone lessons, experts tell Congress",
-      "link": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
-      "pubDate": "2026-12-09T17:42:57Z",
-      "snippet": "Retired Rear Adm. Mark Montgomery told lawmakers the U.S. still hasn\u2019t absorbed Ukraine\u2019s counter-drone lessons, leaving American forces exposed in the Gulf.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Military acquisition reforms risk keeping old system \u2018under a new label,\u2019 GAO says",
-      "link": "https://www.defensenews.com/pentagon/2026/12/09/military-acquisition-reforms-risk-keeping-old-system-under-a-new-label-gao-says/",
-      "pubDate": "2026-12-09T17:12:25Z",
-      "snippet": "The military services\u2019 plans to overhaul an outdated weapons acquisition system may amount to more of the same under a new name, according to the office.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "France starts work on ground-launched deep-strike ballistic missile for 2035",
-      "link": "https://www.defensenews.com/global/europe/2026/12/09/france-starts-work-on-ground-launched-deep-strike-ballistic-missile-for-2035/",
-      "pubDate": "2026-12-09T16:28:15Z",
-      "snippet": "France has kicked off a program to develop a ground-launched conventional ballistic missile with a range of 2,500 kilometers (1,553 miles).",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US Navy successfully tests new missile launcher to boost NATO\u2019s power at sea",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-navy-successfully-tests-new-missile-launcher-to-boost-natos-power-at-sea/",
-      "pubDate": "2026-12-09T14:35:14Z",
-      "snippet": "The U.S. Navy led a series of successful live-fire tests that saw a RIM-162 Evolved Sea Sparrow Missile shot from a new flexible deck launching system.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
       "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
       "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
       "pubDate": "2026-12-09T14:00:00Z",
@@ -73,15 +91,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
-      "link": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/",
-      "pubDate": "2026-12-09T12:17:16Z",
-      "snippet": "The Romanian Ministry of National Defence plans to buy two Surface-to-Air Missile Operations Center (SAMOC) systems from Airbus Defence and Space, setting up a joint procurement with Germany.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
@@ -228,15 +237,6 @@
       "color": "#2a9d8f"
     },
     {
-      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-      "pubDate": "2026-11-27T15:35:22Z",
-      "snippet": "Paris, France &#124; November 2026 \u2014 Novaspace\u2019s Space Defense &#38; Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
       "title": "Harvard\u2019s tiny UV light chip could help shrink quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
       "pubDate": "2026-11-27T03:22:20Z",
@@ -244,15 +244,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "The \u2018bare-knuckled\u2019 future of life in space with Tim Marshall",
-      "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-      "pubDate": "2026-11-26T17:53:00Z",
-      "snippet": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United [&#8230;]\nThe post ...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
     },
     {
       "title": "Interstellar solar sails hit a bizarre problem at 75% of light speed",
