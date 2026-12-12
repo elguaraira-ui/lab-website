@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-11T03:57:45.575974Z",
-  "count": 39,
+  "updated": "2026-12-12T03:48:45.471858Z",
+  "count": 42,
   "items": [
+    {
+      "title": "What comes next for the Space Development Agency",
+      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "pubDate": "2026-12-12T01:10:18Z",
+      "snippet": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews\u2019 Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force [&#8230;]\nThe post What ...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+      "link": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+      "pubDate": "2026-12-11T21:01:42Z",
+      "snippet": "The consequences of growing adversary drone capabilities are proving worse than previously understood, write two think tank directors.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Troops\u2019 pay raises outlined as Congress debates budget | Headlines",
+      "link": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines/",
+      "pubDate": "2026-12-11T19:16:12Z",
+      "snippet": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change \u2014 those and other stories in this week\u2019s headline...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Italy weighs sovereignty fallout of Iceye\u2019s bid for Avio; Leonardo to up its stake",
+      "link": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
+      "pubDate": "2026-12-11T17:16:30Z",
+      "snippet": "Italy\u2019s state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm to buy out the company.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "German parliament approves \u20ac3 billion in military purchases, mostly Patriot missiles",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+      "pubDate": "2026-12-11T16:07:28Z",
+      "snippet": "Germany\u2019s parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense interceptors to help replenish st...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+      "pubDate": "2026-12-11T15:37:12Z",
+      "snippet": "The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace the U.S. Army\u2019s FIM-92 Stinger missile completing a guided fli...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
+      "link": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
+      "pubDate": "2026-12-11T15:02:41Z",
+      "snippet": "The Navy could buy three next-generation destroyers for the price of one Trump-class battleship, congressional budget analysts said Thursday.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Rheinmetall unveils missile vehicle for Germany\u2019s revived Army air defense branch",
+      "link": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
+      "pubDate": "2026-12-11T10:22:09Z",
+      "snippet": "Rheinmetall has unveiled a model of a Boxer-based air defense missile vehicle designed to protect German Army troops on the move, aiming to have a test vehicle produced by May 2029.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "BAE wins 10-year, \u00a33.85 billion contract to sustain UK\u2019s Typhoon fleet",
       "link": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
@@ -16,15 +88,6 @@
       "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
       "pubDate": "2026-12-10T19:41:56Z",
       "snippet": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of communication with the nuc...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
-      "link": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
-      "pubDate": "2026-12-10T18:24:15Z",
-      "snippet": "It is the second time in two months that the Air Force has had to restrict access to a major IT program due to cybersecurity concerns.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
@@ -46,33 +109,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "Elbit Systems sells UK drone engine plant following years of anti-Israel protests",
-      "link": "https://www.defensenews.com/global/europe/2026/12/10/elbit-systems-sells-uk-drone-engine-plant-following-years-of-anti-israel-protests/",
-      "pubDate": "2026-12-10T12:27:33Z",
-      "snippet": "Owned by Elbit since 1995, the facility became a prominent target of demonstrations and vandalism by anti-Israel groups from across the United Kingdom.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Pentagon adopts \u2018incorrect targeting,\u2019 retires \u2018friendly fire\u2019 after F-16 shot down",
-      "link": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
-      "pubDate": "2026-12-09T21:26:21Z",
-      "snippet": "\"Incorrect targeting\" and the \"fog of conflict\" have been adopted by the Pentagon to describe Monday's friendly-fire incident in which a U.S. F-16 was shot down by another U.S. aircraft.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US Air Force needs multiple large combat drone designs for different missions, general says",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
-      "pubDate": "2026-12-09T20:26:56Z",
-      "snippet": "The general overseeing Air Force weapons testing defended the service's recent decision to launch a new fighter drone acquisition effort to replace the MQ-9 Reaper.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Finding the gaps in space situational awareness",
@@ -187,15 +223,6 @@
       "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
       "pubDate": "2026-12-01T11:00:00Z",
       "snippet": "LOS ANGELES, Tuesday, Dec 1st, 2026 &#8211; Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft enginee...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-      "pubDate": "2026-11-30T14:00:00Z",
-      "snippet": "The Spanish company&#8217;s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while th...",
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
