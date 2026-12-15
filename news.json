@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-12T03:48:45.471858Z",
-  "count": 42,
+  "updated": "2026-12-15T08:05:00.929318Z",
+  "count": 41,
   "items": [
+    {
+      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
+      "pubDate": "2026-12-14T21:58:25Z",
+      "snippet": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Government funding bill includes $27B boost for military",
+      "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+      "pubDate": "2026-12-14T21:14:50Z",
+      "snippet": "Legislation signed Friday by Trump to keep the federal government funded includes an additional $27 billion for the DoD for equipment, shipbuilding, cybersecurity and AI.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
+      "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+      "pubDate": "2026-12-14T18:36:20Z",
+      "snippet": "Little-seen weapons systems, from stealth fighters to collaborative combat aircraft, were front and center at the recent six-day China International Aviation &#38; Aerospace Exhibition.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Buzz off: US Army wants uniforms to repel insects",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
+      "pubDate": "2026-12-14T15:56:37Z",
+      "snippet": "The U.S. Army is looking for new, insect-repelling materials that can be incorporated into soldiers' existing uniforms.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26",
+      "link": "https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/",
+      "pubDate": "2026-12-14T14:07:53Z",
+      "snippet": "Congress looks to nail down pay increases for service members amid budget negotiations. Plus, a conversation with the Army Material Command.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "More critical supplies, faster: A conversation with the Army Material Command",
+      "link": "https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/",
+      "pubDate": "2026-12-14T14:07:35Z",
+      "snippet": "Lt. Gen. Gavin Lawrence discusses initiatives his command is working on to speed up the production of supplies and arms for soldiers.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Global arms makers notch record sales | Defense Dollars",
+      "link": "https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/",
+      "pubDate": "2026-12-14T14:06:47Z",
+      "snippet": "A new report says 2025 was a banner year for weapons manufacturers, with sales up nearly 8% over the prior year to $766 billion.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+      "pubDate": "2026-12-14T11:34:35Z",
+      "snippet": "Chinese officials hoped the likes of Taiwan, Japan and the United States noticed not just the unprecedented volume of weaponry at the show, but the modernity of it.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Diamonds aren\u2019t forever at eight times the speed of sound",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+      "pubDate": "2026-12-14T04:16:38Z",
+      "snippet": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond conve...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
+    {
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "pubDate": "2026-12-13T13:13:20Z",
+      "snippet": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental ...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
+    {
+      "title": "New plastic uses atomic chaos to block heat without sacrificing strength",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
+      "pubDate": "2026-12-12T13:22:11Z",
+      "snippet": "Researchers have discovered a way to slow the movement of heat through plastics by disrupting vibrations at the atomic level, creating a flame-retardant material without sacrificing desirable mechanic...",
+      "source": "ScienceDaily",
+      "category": "engineering",
+      "color": "#2a9d8f"
+    },
     {
       "title": "What comes next for the Space Development Agency",
       "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
@@ -25,69 +124,6 @@
       "link": "https://www.defensenews.com/video/2026/12/11/troops-pay-raises-outlined-as-congress-debates-budget-headlines/",
       "pubDate": "2026-12-11T19:16:12Z",
       "snippet": "Lawmakers are poised to finalize the amount of pay increases for service members as the Department of War suffers a setback on an official name change \u2014 those and other stories in this week\u2019s headline...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Italy weighs sovereignty fallout of Iceye\u2019s bid for Avio; Leonardo to up its stake",
-      "link": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
-      "pubDate": "2026-12-11T17:16:30Z",
-      "snippet": "Italy\u2019s state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm to buy out the company.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "German parliament approves \u20ac3 billion in military purchases, mostly Patriot missiles",
-      "link": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-      "pubDate": "2026-12-11T16:07:28Z",
-      "snippet": "Germany\u2019s parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense interceptors to help replenish st...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
-      "pubDate": "2026-12-11T15:37:12Z",
-      "snippet": "The two tests included a single operator directing a swarm of more than 30 small uncrewed aircraft and the company's candidate to replace the U.S. Army\u2019s FIM-92 Stinger missile completing a guided fli...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
-      "link": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
-      "pubDate": "2026-12-11T15:02:41Z",
-      "snippet": "The Navy could buy three next-generation destroyers for the price of one Trump-class battleship, congressional budget analysts said Thursday.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Rheinmetall unveils missile vehicle for Germany\u2019s revived Army air defense branch",
-      "link": "https://www.defensenews.com/global/europe/2026/12/11/rheinmetall-unveils-missile-vehicle-for-germanys-revived-army-air-defense-branch/",
-      "pubDate": "2026-12-11T10:22:09Z",
-      "snippet": "Rheinmetall has unveiled a model of a Boxer-based air defense missile vehicle designed to protect German Army troops on the move, aiming to have a test vehicle produced by May 2029.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "BAE wins 10-year, \u00a33.85 billion contract to sustain UK\u2019s Typhoon fleet",
-      "link": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
-      "pubDate": "2026-12-11T00:01:00Z",
-      "snippet": "BAE Systems won a ten-year contract to sustain the Royal Air Force\u2019s fleet of Eurofighter Typhoon jets, with the agreement valued at \u00a33.85 billion (US$5 billion).",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
-      "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
-      "pubDate": "2026-12-10T19:41:56Z",
-      "snippet": "Adm. Daryl Caudle announced the formation of the U.S. 9th Fleet, which will oversee ballistic missile submarines, E-6B Mercury aircraft and facilities and bases in charge of communication with the nuc...",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
@@ -201,15 +237,6 @@
       "color": "#1a6da8"
     },
     {
-      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-      "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
-      "pubDate": "2026-12-01T15:45:53Z",
-      "snippet": "A buyer may spot a supplier&#8217;s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer [&#8230;]\nThe post What...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
       "title": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
       "pubDate": "2026-12-01T12:42:15Z",
@@ -217,15 +244,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
-      "pubDate": "2026-12-01T11:00:00Z",
-      "snippet": "LOS ANGELES, Tuesday, Dec 1st, 2026 &#8211; Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft enginee...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
     },
     {
       "title": "This bullet-stopping metal foam could make cars dramatically safer",
@@ -349,33 +367,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261111005853.htm",
       "pubDate": "2026-11-13T01:40:17Z",
       "snippet": "Researchers at Brown University have overcome a major obstacle to creating ultra-low-power computer chips that could help slash the energy demands of AI. Their breakthrough eliminates a long-standing ...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "A massive new simulation reveals how the universe emerged from darkness",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261110042534.htm",
-      "pubDate": "2026-11-12T04:07:24Z",
-      "snippet": "A groundbreaking new supercomputer simulation is revealing how the universe escaped its cosmic dark age and transformed into a cosmos filled with stars and galaxies. Called Lumina, it recreates 2 bill...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "Global fossil fuel emissions set to fall in 2026, but total CO2 keeps rising",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
-      "pubDate": "2026-11-10T06:05:25Z",
-      "snippet": "Global fossil fuel emissions are projected to fall in 2026 as renewable energy and electric vehicles gain ground, but rising emissions from deforestation threaten to push total CO2 emissions to a new ...",
-      "source": "ScienceDaily",
-      "category": "engineering",
-      "color": "#2a9d8f"
-    },
-    {
-      "title": "A hidden limit of space and time could unlock electronics 100,000 times faster",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261106174537.htm",
-      "pubDate": "2026-11-07T23:34:19Z",
-      "snippet": "Scientists have discovered a surprising quantum limit that prevents electrons from being tracked with unlimited precision in both space and time. The breakthrough could pave the way for manipulating c...",
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
