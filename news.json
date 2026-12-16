@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-16T04:52:54.303862Z",
+  "updated": "2026-12-16T20:04:42.045814Z",
   "count": 35,
   "items": [
+    {
+      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+      "pubDate": "2026-12-16T19:02:39Z",
+      "snippet": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and c...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
+      "link": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+      "pubDate": "2026-12-16T18:09:47Z",
+      "snippet": "French lawmakers in a report to the National Assembly\u2019s defense committee called for the government to officially end a program with Germany to develop a future ground combat system.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "pubDate": "2026-12-16T17:59:53Z",
+      "snippet": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. m...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "General Atomics to spend around $600 million to resume Reaper drone production",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+      "pubDate": "2026-12-16T17:07:49Z",
+      "snippet": "U.S. defense firm General Atomics is taking steps to resume its MQ-9 Reaper drone production line in San Diego with an estimated expenditure of about $600 million.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+      "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+      "pubDate": "2026-12-16T15:00:00Z",
+      "snippet": "PETERSBURG, FL \u2013 December 16, 2026 \u2013 Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and oper...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "The Space Industry\u2019s Next Giant Leap Starts at Purdue",
+      "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+      "pubDate": "2026-12-16T15:00:00Z",
+      "snippet": "For generations, Purdue University has helped educate and train the professionals at the heart of America\u2019s space program.\nThe post The Space Industry\u2019s Next Giant Leap Starts at Purdue appeared first...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
     {
       "title": "Pilot program will test firefighting drone aircraft at military bases",
       "link": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
@@ -37,42 +91,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-      "link": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-      "pubDate": "2026-12-15T08:52:47Z",
-      "snippet": "President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter je...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
-      "pubDate": "2026-12-14T21:58:25Z",
-      "snippet": "Instead of bringing in cranes to extricate stuck C-130s, the Air Force wants portable self-recovery kits that allow the aircraft to free themselves.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Government funding bill includes $27B boost for military",
-      "link": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
-      "pubDate": "2026-12-14T21:14:50Z",
-      "snippet": "Legislation signed Friday by Trump to keep the federal government funded includes an additional $27 billion for the DoD for equipment, shipbuilding, cybersecurity and AI.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
-      "link": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
-      "pubDate": "2026-12-14T18:36:20Z",
-      "snippet": "Little-seen weapons systems, from stealth fighters to collaborative combat aircraft, were front and center at the recent six-day China International Aviation &#38; Aerospace Exhibition.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Diamonds aren\u2019t forever at eight times the speed of sound",
@@ -172,24 +190,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "Cimarron Selects AdaCore\u2019s SPARK Pro for AURORA Resilient Space Middleware",
-      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/",
-      "pubDate": "2026-12-03T18:19:00Z",
-      "snippet": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AUROR...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "The threats to space and the space industry in 2027",
-      "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/",
-      "pubDate": "2026-12-03T16:44:38Z",
-      "snippet": "In this episode, SpaceNews\u2019 Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews\u2019 annual Icon awards. The two [&#8230;]\nThe post The thr...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
     },
     {
       "title": "A forgotten World War II invention inspires \u201csuper ice\u201d that rivals concrete in strength",
