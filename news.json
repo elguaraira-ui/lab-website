@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-17T16:58:53.844190Z",
-  "count": 38,
+  "updated": "2026-12-18T16:30:58.150438Z",
+  "count": 36,
   "items": [
+    {
+      "title": "RTX awards subcontract to GM for Tomahawk missile components",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+      "pubDate": "2026-12-18T16:10:00Z",
+      "snippet": "Defense contractor RTX said on Friday it awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+      "pubDate": "2026-12-18T12:57:56Z",
+      "snippet": "Faced by a belligerent neighbor to its north, one whose military outnumbers it by nearly three to one, South Korea is putting its trust in unmanned technology.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+      "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+      "pubDate": "2026-12-17T18:45:00Z",
+      "snippet": "The European Union\u2019s flagship defense research and development fund plans to allocate \u20ac1 billion (US$1.1 billion) in 2027 for projects that include an electromagnetic railgun and high-power laser weap...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Using space to fix the weather forecast with Rei Goffer",
+      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+      "pubDate": "2026-12-17T18:31:12Z",
+      "snippet": "In this episode, SpaceNews\u2019 Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI\u2019s role in foreca...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
     {
       "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
       "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
@@ -30,51 +66,6 @@
       "color": "#1a6da8"
     },
     {
-      "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
-      "link": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
-      "pubDate": "2026-12-17T14:49:49Z",
-      "snippet": "\u201cWhen comparing 2016 to 2024, the services spent $3.8 billion more to fly aircraft 360,000 fewer flight hours,\u201d a GAO official told Defense News.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Germany goes on year-end \u20ac20 billion military shopping spree: new Taurus missile and more Leopard tanks",
-      "link": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
-      "pubDate": "2026-12-17T13:00:30Z",
-      "snippet": "German lawmakers approved \u20ac20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Pentagon seeks \u2018elite engineers\u2019 for new weapons development group",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
-      "pubDate": "2026-12-17T13:00:00Z",
-      "snippet": "The DoD is looking for engineers to serve as a direct link between technologists and Pentagon senior leadership to recommend investments in critical technology.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Senators prepared to work through weekend as NDAA remains unresolved",
-      "link": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
-      "pubDate": "2026-12-17T01:20:54Z",
-      "snippet": "Passage of the annual defense budget bill hinges on language that limits funding for the Iran war, Hill staffers said.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Hegseth\u2019s \u2018Elite 8\u2019 to expand Pentagon \u2018Drone Dominance\u2019 program",
-      "link": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
-      "pubDate": "2026-12-16T20:10:17Z",
-      "snippet": "Defense Secretary Pete Hegseth announced that the Pentagon\u2019s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the \u201cElite 8.\"",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
       "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
       "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
       "pubDate": "2026-12-16T19:02:39Z",
@@ -82,15 +73,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
-      "link": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
-      "pubDate": "2026-12-16T18:09:47Z",
-      "snippet": "French lawmakers in a report to the National Assembly\u2019s defense committee called for the government to officially end a program with Germany to develop a future ground combat system.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
