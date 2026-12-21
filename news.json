@@ -1,30 +1,57 @@
 {
-  "updated": "2026-12-18T16:30:58.150438Z",
-  "count": 36,
+  "updated": "2026-12-21T19:58:49.538997Z",
+  "count": 37,
   "items": [
     {
-      "title": "RTX awards subcontract to GM for Tomahawk missile components",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
-      "pubDate": "2026-12-18T16:10:00Z",
-      "snippet": "Defense contractor RTX said on Friday it awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles.",
+      "title": "US troops on frontline with China step up training to repair runways under fire",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
+      "pubDate": "2026-12-21T17:29:28Z",
+      "snippet": "U.S. airmen and their allies trained to rapidly repair runways during drills across Japan in October, practicing the skills needed to revive airfields after attacks by China\u2019s growing missile arsenal.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
     },
     {
-      "title": "South Korea bets big on unmanned weaponry in standoff with the North",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
-      "pubDate": "2026-12-18T12:57:56Z",
-      "snippet": "Faced by a belligerent neighbor to its north, one whose military outnumbers it by nearly three to one, South Korea is putting its trust in unmanned technology.",
+      "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+      "link": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+      "pubDate": "2026-12-21T16:47:55Z",
+      "snippet": "Congress appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons development.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
     },
     {
-      "title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
-      "link": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
-      "pubDate": "2026-12-17T18:45:00Z",
-      "snippet": "The European Union\u2019s flagship defense research and development fund plans to allocate \u20ac1 billion (US$1.1 billion) in 2027 for projects that include an electromagnetic railgun and high-power laser weap...",
+      "title": "Pentagon investigates housing concerns | MOAA Headlines",
+      "link": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
+      "pubDate": "2026-12-21T14:36:29Z",
+      "snippet": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week\u2019s MOAA headlines.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "A sweeping veterans bill heads to Trump\u2019s desk | Defense News Weekly Full Episode 12.22.26",
+      "link": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+      "pubDate": "2026-12-21T14:34:42Z",
+      "snippet": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Pentagon embraces generative AI but results remain unclear, review says",
+      "link": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+      "pubDate": "2026-12-21T13:00:00Z",
+      "snippet": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Vietnam scrambles to shake up its mix of weapon suppliers",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
+      "pubDate": "2026-12-21T12:39:14Z",
+      "snippet": "Vietnam is sharply boosting indigenous capabilities as well as opening up to Western suppliers as it modernizes its military, a trend on display at a recent arms show in the country.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
@@ -37,15 +64,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
-      "link": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
-      "pubDate": "2026-12-17T16:00:02Z",
-      "snippet": "Defense Secretary Pete Hegseth announced that the Pentagon\u2019s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the \u201cElite 8,\u201d and include a wide range of sys...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -181,15 +199,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-      "pubDate": "2026-12-08T16:09:19Z",
-      "snippet": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
     },
     {
       "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
