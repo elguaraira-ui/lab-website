@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-21T19:58:49.538997Z",
+  "updated": "2026-12-22T17:45:16.024037Z",
   "count": 37,
   "items": [
+    {
+      "title": "Italian startup Space Industries maps growth plans for new factory",
+      "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
+      "pubDate": "2026-12-22T17:24:28Z",
+      "snippet": "ATLANTA \u2013 Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. T...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
+      "link": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/",
+      "pubDate": "2026-12-22T15:48:32Z",
+      "snippet": "Switzerland agreed to buy eight fire units of Rheinmetall\u2019s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12\u2019s HummingSat",
+      "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
+      "pubDate": "2026-12-22T15:00:00Z",
+      "snippet": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and execute...",
+      "source": "SpaceNews",
+      "category": "aerospace",
+      "color": "#1a6da8"
+    },
+    {
+      "title": "A sweeping veterans bill heads to Trump\u2019s desk | Defense News Weekly Full Episode 12.22.26",
+      "link": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+      "pubDate": "2026-12-22T14:42:00Z",
+      "snippet": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Analysis: Chinese satellite weapon test marks \u2018Sputnik moment\u2019 in new space race",
+      "link": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
+      "pubDate": "2026-12-22T13:42:24Z",
+      "snippet": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijin...",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "US troops on frontline with China step up training to repair runways under fire",
       "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/us-troops-on-frontline-with-china-step-up-training-to-repair-runways-under-fire/",
@@ -16,42 +61,6 @@
       "link": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
       "pubDate": "2026-12-21T16:47:55Z",
       "snippet": "Congress appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons development.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Pentagon investigates housing concerns | MOAA Headlines",
-      "link": "https://www.defensenews.com/video/2026/12/21/pentagon-investigates-housing-concerns-moaa-headlines/",
-      "pubDate": "2026-12-21T14:36:29Z",
-      "snippet": "An investigation and lawsuit put the spotlight on maintenance at military housing locations, and holiday scams lurk in the seasonal rush in this week\u2019s MOAA headlines.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "A sweeping veterans bill heads to Trump\u2019s desk | Defense News Weekly Full Episode 12.22.26",
-      "link": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-      "pubDate": "2026-12-21T14:34:42Z",
-      "snippet": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Pentagon embraces generative AI but results remain unclear, review says",
-      "link": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
-      "pubDate": "2026-12-21T13:00:00Z",
-      "snippet": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Vietnam scrambles to shake up its mix of weapon suppliers",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/21/vietnam-scrambles-to-shake-up-its-mix-of-weapon-suppliers/",
-      "pubDate": "2026-12-21T12:39:14Z",
-      "snippet": "Vietnam is sharply boosting indigenous capabilities as well as opening up to Western suppliers as it modernizes its military, a trend on display at a recent arms show in the country.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
@@ -178,15 +187,6 @@
       "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
       "pubDate": "2026-12-09T18:01:26Z",
       "snippet": "In this episode, SpaceNews\u2019 Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [&#8230;...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
-    },
-    {
-      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
-      "pubDate": "2026-12-09T14:00:00Z",
-      "snippet": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aeros...",
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
