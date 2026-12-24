@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-23T17:39:09.729283Z",
-  "count": 35,
+  "updated": "2026-12-24T17:28:34.729521Z",
+  "count": 37,
   "items": [
+    {
+      "title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
+      "link": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/",
+      "pubDate": "2026-12-24T11:53:30Z",
+      "snippet": "The Italian government increased the use of its so-called \u201cGolden Power\u201d authority over the Italian defense and aerospace industry by 71% in 2026.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Ukraine takes out first Russian target with homegrown ballistic missile",
+      "link": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/",
+      "pubDate": "2026-12-23T22:54:56Z",
+      "snippet": "The announcement comes the day before the first of three holiday ceasefires.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine, claims unauthorized drone use",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/",
+      "pubDate": "2026-12-23T19:12:10Z",
+      "snippet": "Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "The US military just released a new counter-drone handbook. Here are the highlights.",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/",
+      "pubDate": "2026-12-23T17:43:52Z",
+      "snippet": "The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "Japan to fortify Iwo Jima with new military base",
       "link": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/",
@@ -37,24 +73,6 @@
       "source": "SpaceNews",
       "category": "aerospace",
       "color": "#1a6da8"
-    },
-    {
-      "title": "A sweeping veterans bill heads to Trump\u2019s desk | Defense News Weekly Full Episode 12.22.26",
-      "link": "https://www.defensenews.com/video/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
-      "pubDate": "2026-12-22T14:42:00Z",
-      "snippet": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Analysis: Chinese satellite weapon test marks \u2018Sputnik moment\u2019 in new space race",
-      "link": "https://www.defensenews.com/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/",
-      "pubDate": "2026-12-22T13:42:24Z",
-      "snippet": "When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijin...",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
     },
     {
       "title": "Using space to fix the weather forecast with Rei Goffer",
