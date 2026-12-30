@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-29T18:22:13.707958Z",
-  "count": 35,
+  "updated": "2026-12-30T23:03:12.347561Z",
+  "count": 36,
   "items": [
+    {
+      "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+      "pubDate": "2026-12-30T19:36:07Z",
+      "snippet": "Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "US Army accepts first M1E3 Abrams prototype",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
+      "pubDate": "2026-12-30T18:49:25Z",
+      "snippet": "General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid propulsion, among other changes.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+      "link": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/",
+      "pubDate": "2026-12-30T12:01:16Z",
+      "snippet": "The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+      "pubDate": "2026-12-29T20:32:48Z",
+      "snippet": "The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "Trump says Cuban drones \u2018had a lot of bite.\u2019 Experts are divided.",
       "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
@@ -25,33 +61,6 @@
       "link": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
       "pubDate": "2026-12-29T01:11:29Z",
       "snippet": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/",
-      "pubDate": "2026-12-28T21:02:20Z",
-      "snippet": "The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
-      "link": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
-      "pubDate": "2026-12-28T19:08:23Z",
-      "snippet": "Gen. Dan Caine confirmed Monday that intelligence and refueling aircraft were launched in support of the operation, while four F-35A Lightning fighter jets executed the strikes.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-      "link": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/",
-      "pubDate": "2026-12-28T18:29:36Z",
-      "snippet": "The Pentagon sent additional troops to defend Naval Station Guantanamo Bay ahead of Monday\u2019s strikes against Cuba, Gen. Dan Caine confirmed Monday.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
