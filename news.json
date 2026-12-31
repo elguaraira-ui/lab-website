@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-30T23:03:12.347561Z",
+  "updated": "2026-12-31T18:17:41.899457Z",
   "count": 36,
   "items": [
+    {
+      "title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
+      "link": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/",
+      "pubDate": "2026-12-31T17:45:10Z",
+      "snippet": "Ukrainian troops say they are losing drones as Russian EW cuts access and Starlink service slows, adding urgency to Europe\u2019s search for an alternative to Elon Musk\u2019s network.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "DARPA explores mining asteroids for rocket propellant",
+      "link": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/",
+      "pubDate": "2026-12-31T16:40:53Z",
+      "snippet": "The military research agency said mining propellant from asteroids would make space travel significantly more practical.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
+    {
+      "title": "China pursues \u2018launch-on-warning\u2019 nuclear posture, new Pentagon report says",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/",
+      "pubDate": "2026-12-31T14:44:49Z",
+      "snippet": "Such policies worry arms control experts, who point to the dangers of making catastrophic decisions under extreme time pressure.",
+      "source": "Defense News",
+      "category": "defense",
+      "color": "#8b1a1a"
+    },
     {
       "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
       "link": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
@@ -43,24 +70,6 @@
       "link": "https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
       "pubDate": "2026-12-29T17:56:28Z",
       "snippet": "Questions remain regarding the scale and scope of Cuba's drone and missile arsenal.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
-      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
-      "pubDate": "2026-12-29T15:30:53Z",
-      "snippet": "Bangladesh has signed an agreement with China to buy Chengdu Aircraft Corporation\u2019s J-10 CE fighter jets, expanding Beijing's role as an arms supplier in the region.",
-      "source": "Defense News",
-      "category": "defense",
-      "color": "#8b1a1a"
-    },
-    {
-      "title": "US prepared for retaliation by Cuba that never came",
-      "link": "https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
-      "pubDate": "2026-12-29T01:11:29Z",
-      "snippet": "The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.",
       "source": "Defense News",
       "category": "defense",
       "color": "#8b1a1a"
@@ -181,15 +190,6 @@
       "source": "ScienceDaily",
       "category": "engineering",
       "color": "#2a9d8f"
-    },
-    {
-      "title": "What comes next for the Space Development Agency",
-      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-      "pubDate": "2026-12-12T01:10:18Z",
-      "snippet": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews\u2019 Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force [&#8230;]\nThe post What ...",
-      "source": "SpaceNews",
-      "category": "aerospace",
-      "color": "#1a6da8"
     },
     {
       "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
